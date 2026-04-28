@@ -1,0 +1,61 @@
+const win = window.open("about:blank", "_blank");
+
+win.document.write(`
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>Classroom</title>
+<style>
+body{
+  margin:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:#f1f3f4;
+  font-family:Arial,sans-serif;
+}
+.logo-box{
+  text-align:center;
+}
+.logo{
+  width:120px;
+  height:120px;
+  background:#0F9D58;
+  border-radius:18px;
+  position:relative;
+  margin:auto;
+}
+.logo:before{
+  content:"";
+  position:absolute;
+  width:70px;
+  height:35px;
+  background:#fff;
+  border-radius:8px;
+  left:25px;
+  top:35px;
+}
+.logo:after{
+  content:"👤";
+  position:absolute;
+  font-size:32px;
+  left:42px;
+  top:38px;
+}
+h1{
+  margin-top:20px;
+  color:#202124;
+}
+</style>
+</head>
+<body>
+<div class="logo-box">
+<div class="logo"></div>
+<h1>Google Classroom</h1>
+</div>
+</body>
+</html>
+`);
+win.document.close();
